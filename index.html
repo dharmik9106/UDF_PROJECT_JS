@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Mark App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>📊 Student Result</h1>
+
+    <form id="markForm">
+      <input type="number" placeholder="Hindi" id="hindi" required>
+      <input type="number" placeholder="English" id="english" required>
+      <input type="number" placeholder="Maths" id="maths" required>
+      <input type="number" placeholder="Science" id="science" required>
+      <input type="number" placeholder="Sanskrit" id="sanskrit" required>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <div class="result" id="result">
+      <p>Total : <span id="total"></span></p>
+      <p>Percentage : <span id="percentage"></span></p>
+      <p>Grade : <span id="grade"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
